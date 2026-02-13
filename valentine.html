@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You, Baby ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow-x: hidden;
+}
+
+/* FLOATING IMAGES */
+.floating-img {
+  position: absolute;
+  width: 180px;   /* 🔥 IMAGE SIZE – change here */
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  animation: float 6s ease-in-out infinite;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.img1 { top: 5%; left: 5%; }
+.img2 { top: 8%; right: 5%; animation-delay: 1s; }
+.img3 { bottom: 8%; left: 5%; animation-delay: 2s; }
+.img4 { bottom: 8%; right: 5%; animation-delay: 3s; }
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-25px); }
+  100% { transform: translateY(0); }
+}
+
+/* CARD */
+.card {
+  max-width: 750px;
+  margin: 120px auto;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 40px;
+  color: white;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.card h1 {
+  text-align: center;
+  font-size: 38px;
+}
+
+.card p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+button {
+  margin: 30px 10px 0;
+  padding: 15px 35px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: #ffd700;
+  font-weight: bold;
+}
+
+#page2 {
+  display: none;
+}
+</style>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+
+<!-- 🎵 BACKGROUND MUSIC -->
+<audio autoplay loop controls style="position:fixed; bottom:15px; right:15px; z-index:999;">
+  <source src="https://drive.google.com/uc?export=download&id=15jYAaM4mLhV-OBW1axwJLx1ig3oLbfZb" type="audio/mpeg">
+</audio>
+
+<!-- FLOATING IMAGES -->
+<img class="floating-img img1" src="https://i.imgur.com/Tzh07Uq.jpeg" referrerpolicy="no-referrer">
+<img class="floating-img img2" src="https://i.imgur.com/qITBwZi.jpeg" referrerpolicy="no-referrer">
+<img class="floating-img img3" src="https://i.imgur.com/3dmeAGX.jpeg" referrerpolicy="no-referrer">
+<img class="floating-img img4" src="https://i.imgur.com/VfBWMsk.jpeg" referrerpolicy="no-referrer">
+
+
+<!-- PAGE 1 -->
+<div class="card" id="page1">
+  <h1>My Baby ❤️</h1>
+
+  <p>
+    Baby I hope you’re sitting comfortably while reading this.
+    Everything here comes straight from my heart.
+  </p>
+
+  <p>
+    Loving you has changed my life in ways I never expected.
+    You make ordinary days feel extraordinary.
+  </p>
+
+  <p>
+    I just want to tell you every moment with you feels like magic.
+    From your smile, to your laugh, to just being you,
+    you make my world brighter than I ever imagined.
+  </p>
+
+  <p>
+    Honestly, I still can’t believe how lucky I am to have you.
+    You’re not just my girlfriend, you’re my best friend,
+    my safe place, my happiness, my everything.
+  </p>
+
+  <p>
+    You inspire me to be better, to dream bigger.
+    Every little thing about you — your kindness, your patience —
+    makes me fall in love with you all over again.
+  </p>
+
+  <p>
+    I promise to always be there for you,
+    to hold your hand through everything,
+    to support your dreams,
+    and to make you feel as loved as you make me feel every single day.
+  </p>
+
+  <p>
+    I promise to choose you every day,
+    even on quiet days,
+    even when life feels hard.
+    I promise to protect your heart,
+    and honor it forever.
+  </p>
+
+  <p style="font-weight:bold; text-align:center;">
+    Baby… will you be my Valentine? 💖
+  </p>
+
+  <div style="text-align:center;">
+    <button onclick="yesClicked()">YES 💕</button>
+    <button onclick="noClicked()" id="noBtn">NO 🙈</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card" id="page2">
+  <h1>Thank You, Baby ❤️</h1>
+
+  <p>
+    If you’re here… it means you said yes.
+    My heart feels full just knowing you chose me.
+  </p>
+
+  <p>
+    Baby, I will fetch you tomorrow.
+    <br><br>
+    📅 Date: 14 February 2026  
+    <br>
+    ⏰ Time: 7:37 PM  
+    <br>
+    📍 Venue: Pizza Mansion
+  </p>
+
+  <p style="font-weight:bold; text-align:center;">
+    Happy Valentine’s Day, my baby 💖<br>
+    I’m always yours.
+  </p>
+</div>
+
+<script>
+function yesClicked() {
+  document.getElementById("page1").style.display = "none";
+  document.getElementById("page2").style.display = "block";
+}
+
+function noClicked() {
+  const btn = document.getElementById("noBtn");
+  btn.style.position = "absolute";
+  btn.style.left = Math.random() * 80 + "%";
+  btn.style.top = Math.random() * 80 + "%";
+}
+</script>
+
+</body>
+</html>
